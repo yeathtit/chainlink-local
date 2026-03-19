@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-foundry": "^1.1.1",
-    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@types/fs-extra": "^11.0.4",
     "@types/jsdoc-to-markdown": "^7.0.6",
     "dotenv": "^16.4.5",
